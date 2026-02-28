@@ -1,0 +1,186 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-y: hidden;
+}
+section {
+  /* padding: 4rem */
+}
+.navbar {
+  padding: 1rem 4rem;
+}
+#hero-section {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(./images/heroBg.jpg);
+  min-height: 100vh;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  justify-content: center;
+  padding: 0 4rem;
+}
+
+#hero-section > p:nth-of-type(1) {
+  width: fit-content;
+  padding: 0.5rem;
+  border-radius: 3rem;
+  font-size: 0.8rem;
+  font-weight: bolder;
+}
+
+#hero-section > h1 {
+  color: white;
+  font-size: 3rem;
+  overflow: hidden;
+  max-width: 500px;
+}
+
+#hero-section > h1 span {
+  background: linear-gradient(to right, blue, yellow);
+  background-clip: text;
+  color: transparent;
+}
+
+#hero-section > p:nth-of-type(2) {
+  max-width: 400px;
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-top: 1rem;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+}
+
+.hero-btns .btn:nth-of-type(1) {
+  background-color: turquoise;
+  color: white;
+}
+
+.hero-btns .btn:nth-of-type(2) {
+  background-color: transparent;
+  color: white;
+  border: 1px solid #ccc;
+  backdrop-filter: blur(5px);
+}
+
+/* ---------------PLACES SECTION------------------------- */
+#places-section > p:nth-of-type(1) {
+  width: fit-content;
+  margin: auto;
+  padding: 0.5rem;
+  border-radius: 3rem;
+  font-size: 0.8rem;
+  font-weight: bolder;
+}
+#places-section > h1 {
+  overflow: hidden;
+  text-align: center;
+}
+#places-section > p {
+  text-align: center;
+}
+
+#places-cards {
+  /* display: grid;
+  grid-template-columns: repeat(3, 1fr); */
+  /* gap: 2rem 1rem; */
+  /* gap: 1rem; */
+}
+.place-card {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.3)),
+    url(./images/place1.jpg);
+  min-height: 300px;
+  background-position: center;
+  background-size: cover;
+  border-radius: 2rem;
+  transition: background 800ms ease;
+  /* margin: 0.5rem; */
+}
+
+.place-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: white;
+  /* background-color: red; */
+  padding: 1rem;
+  height: 100%;
+  transition: all 400ms ease;
+}
+
+.place-content > div {
+  display: flex;
+  gap: 1rem;
+}
+
+.place-content > a {
+  color: rgb(4, 41, 4);
+  text-decoration: none;
+  font-weight: bold;
+  opacity: 0;
+  /* display: none; */
+  transition: all 200ms ease;
+}
+
+.place-card:hover {
+  background-size: 500px;
+  /* transform: scale(1.2); */
+  /* transition: all 400ms ease; */
+}
+
+.place-card:hover > .place-content > a {
+  opacity: 1;
+  transition: all 500ms ease;
+}
+
+/* --------------------MEDIA QUERY FOR TABLETS--------------- */
+@media screen and (max-width: 768px) {
+  body {
+    /* background-color: green; */
+  }
+  .navbar {
+    padding: 1rem 2rem;
+  }
+  #hero-section {
+    padding: 0 2rem;
+  }
+}
+
+/* -----------MEDIA QUERY FOR SMALL DEVICES------------ */
+@media screen and (max-width: 480px) {
+  body {
+    /* background-color: red; */
+  }
+  section {
+    padding: 2rem;
+  }
+  #hero-section {
+    align-items: center;
+  }
+  #hero-section h1 {
+    text-align: center;
+  }
+  #hero-section p {
+    text-align: center;
+  }
+
+  /* ------------------------PLACES SECTION---------------- */
+  #places-cards {
+    /* grid-template-columns: repeat(1, 1fr); */
+  }
+}
